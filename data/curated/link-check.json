@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-23T14:59:29.525Z",
+ "checkedAt": "2026-11-30T15:49:23.772Z",
  "results": {
   "litellm": [
    {
@@ -101,41 +101,35 @@
     "error": null
    }
   ],
-  "prometheus": [
+  "nvidia-dcgm": [
    {
-    "url": "https://prometheus.io/",
+    "url": "https://developer.nvidia.com/dcgm",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://prometheus.io/docs/introduction/overview/",
+    "url": "https://docs.nvidia.com/datacenter/dcgm/latest/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/prometheus/prometheus",
+    "url": "https://github.com/NVIDIA/dcgm-exporter",
     "status": 200,
     "ok": true,
     "error": null
    }
   ],
-  "grafana": [
+  "nsight-systems": [
    {
-    "url": "https://grafana.com/",
+    "url": "https://developer.nvidia.com/nsight-systems",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://grafana.com/docs/grafana/latest/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/grafana/grafana",
+    "url": "https://docs.nvidia.com/nsight-systems/",
     "status": 200,
     "ok": true,
     "error": null
@@ -161,6 +155,26 @@
     "error": null
    }
   ],
+  "prometheus": [
+   {
+    "url": "https://prometheus.io/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/prometheus/prometheus",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
   "opencost": [
    {
     "url": "https://opencost.io/",
@@ -181,26 +195,6 @@
     "error": null
    }
   ],
-  "helicone": [
-   {
-    "url": "https://www.helicone.ai/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://docs.helicone.ai/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/Helicone/helicone",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
   "langsmith": [
    {
     "url": "https://www.langchain.com/langsmith",
@@ -216,6 +210,26 @@
    },
    {
     "url": "https://github.com/langchain-ai/langsmith-sdk",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "helicone": [
+   {
+    "url": "https://www.helicone.ai/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://docs.helicone.ai/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/Helicone/helicone",
     "status": 200,
     "ok": true,
     "error": null
@@ -256,6 +270,26 @@
    },
    {
     "url": "https://github.com/comet-ml/opik",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "portkey": [
+   {
+    "url": "https://portkey.ai/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://portkey.ai/docs",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/Portkey-AI/gateway",
     "status": 200,
     "ok": true,
     "error": null
@@ -315,35 +349,21 @@
     "error": null
    }
   ],
-  "llm-d": [
+  "grafana": [
    {
-    "url": "https://llm-d.ai/",
+    "url": "https://grafana.com/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://llm-d.ai/docs/dev/operations/observability/inference-cost",
+    "url": "https://grafana.com/docs/grafana/latest/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/llm-d/llm-d",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "nsight-systems": [
-   {
-    "url": "https://developer.nvidia.com/nsight-systems",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://docs.nvidia.com/nsight-systems/",
+    "url": "https://github.com/grafana/grafana",
     "status": 200,
     "ok": true,
     "error": null
@@ -369,21 +389,75 @@
     "error": null
    }
   ],
-  "portkey": [
+  "hf-trl": [
    {
-    "url": "https://portkey.ai/",
+    "url": "https://huggingface.co/docs/trl/index",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://portkey.ai/docs",
+    "url": "https://github.com/huggingface/trl",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "llm-d": [
+   {
+    "url": "https://llm-d.ai/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/Portkey-AI/gateway",
+    "url": "https://llm-d.ai/docs/dev/operations/observability/inference-cost",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/llm-d/llm-d",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "otel-genai": [
+   {
+    "url": "https://opentelemetry.io/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "ecologits": [
+   {
+    "url": "https://ecologits.ai/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://ecologits.ai/latest/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/genai-impact/ecologits",
     "status": 200,
     "ok": true,
     "error": null
@@ -423,100 +497,6 @@
     "error": null
    }
   ],
-  "tensorboard": [
-   {
-    "url": "https://www.tensorflow.org/tensorboard",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://www.tensorflow.org/tensorboard/get_started",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/tensorflow/tensorboard",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "nvidia-dcgm": [
-   {
-    "url": "https://developer.nvidia.com/dcgm",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://docs.nvidia.com/datacenter/dcgm/latest/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/NVIDIA/dcgm-exporter",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "otel-genai": [
-   {
-    "url": "https://opentelemetry.io/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/open-telemetry/semantic-conventions-genai",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "hf-trl": [
-   {
-    "url": "https://huggingface.co/docs/trl/index",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/huggingface/trl",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "ecologits": [
-   {
-    "url": "https://ecologits.ai/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://ecologits.ai/latest/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/genai-impact/ecologits",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
   "triton-metrics": [
    {
     "url": "https://developer.nvidia.com/triton-inference-server",
@@ -532,6 +512,26 @@
    },
    {
     "url": "https://github.com/triton-inference-server/server",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "tensorboard": [
+   {
+    "url": "https://www.tensorflow.org/tensorboard",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://www.tensorflow.org/tensorboard/get_started",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/tensorflow/tensorboard",
     "status": 200,
     "ok": true,
     "error": null
