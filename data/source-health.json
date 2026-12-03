@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-03T07:32:47.329Z",
+ "updatedAt": "2026-12-03T18:02:42.201Z",
  "sources": {
   "litellm": {
    "id": "litellm",
@@ -44,16 +44,26 @@
   },
   "ecb-fx": {
    "id": "ecb-fx",
-   "lastAttemptAt": "2026-12-02T13:48:19.096Z",
-   "lastSuccessAt": "2026-12-02T13:48:19.590Z",
+   "lastAttemptAt": "2026-12-03T18:02:41.569Z",
+   "lastSuccessAt": "2026-12-03T18:02:42.201Z",
    "lastStatus": "ok",
    "lastError": null,
    "recordCount": 29,
-   "durationMs": 493,
+   "durationMs": 631,
    "consecutiveFailures": 0
   }
  },
  "jobs": [
+  {
+   "id": "ecb-fx@2026-12-03T18:02:41.569Z",
+   "sourceId": "ecb-fx",
+   "startedAt": "2026-12-03T18:02:41.569Z",
+   "finishedAt": "2026-12-03T18:02:42.201Z",
+   "status": "ok",
+   "recordCount": 29,
+   "changes": 0,
+   "error": null
+  },
   {
    "id": "azure@2026-12-03T07:32:45.711Z",
    "sourceId": "azure",
@@ -3042,16 +3052,6 @@
    "status": "ok",
    "recordCount": 265,
    "changes": 0,
-   "error": null
-  },
-  {
-   "id": "openrouter@2026-11-01T22:06:20.412Z",
-   "sourceId": "openrouter",
-   "startedAt": "2026-11-01T22:06:20.412Z",
-   "finishedAt": "2026-11-01T22:06:20.513Z",
-   "status": "ok",
-   "recordCount": 445,
-   "changes": 12,
    "error": null
   }
  ]
