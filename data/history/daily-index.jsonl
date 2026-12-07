@@ -1134,3 +1134,26 @@
 {"date":"2026-12-06","dataset":"token","key":"token:openrouter","metric":"output","stats":{"n":437,"min":0.03,"p25":0.6,"median":2.2,"p75":9,"max":180},"origin":"live"}
 {"date":"2026-12-06","dataset":"token","key":"token:third-party-host","metric":"input","stats":{"n":869,"min":0.001,"p25":0.15,"median":0.3,"p75":0.9,"max":16.5},"origin":"live"}
 {"date":"2026-12-06","dataset":"token","key":"token:third-party-host","metric":"output","stats":{"n":869,"min":0.001,"p25":0.24,"median":0.9,"p75":2.25,"max":82.5},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:A100:cloud-list","metric":"perGpuHour","stats":{"n":116,"min":3.3996,"p25":4.4075,"median":4.775,"p75":5.1422,"max":8.1925},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:A100:marketplace","metric":"perGpuHour","stats":{"n":2,"min":0.66545,"p25":0.721525,"median":0.7776,"p75":0.833675,"max":0.88975},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:B200:cloud-list","metric":"perGpuHour","stats":{"n":19,"min":27.04,"p25":31.3675,"median":33.8,"p75":37.18,"max":54.08},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:B200:marketplace","metric":"perGpuHour","stats":{"n":1,"min":9.3753,"p25":9.3753,"median":9.3753,"p75":9.3753,"max":9.3753},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:B300:marketplace","metric":"perGpuHour","stats":{"n":1,"min":11.02695,"p25":11.02695,"median":11.02695,"p75":11.02695,"max":11.02695},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:H100:cloud-list","metric":"perGpuHour","stats":{"n":84,"min":6.98,"p25":8.585,"median":9.11,"p75":12.29,"max":23.326},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:H100:marketplace","metric":"perGpuHour","stats":{"n":3,"min":2.3369,"p25":2.43595,"median":2.535,"p75":3.11045,"max":3.6859},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:H200:cloud-list","metric":"perGpuHour","stats":{"n":31,"min":10.6,"p25":12.561,"median":13.25,"p75":13.835,"max":21.2},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:H200:marketplace","metric":"perGpuHour","stats":{"n":2,"min":4.00125,"p25":4.194138,"median":4.387025,"p75":4.579913,"max":4.7728},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:L40S:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.7344,"p25":0.7344,"median":0.7344,"p75":0.7344,"max":0.7344},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:MI300X:cloud-list","metric":"perGpuHour","stats":{"n":17,"min":6,"p25":7.2,"median":7.5,"p75":8.4,"max":12},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:RTX 4090:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.4652,"p25":0.4652,"median":0.4652,"p75":0.4652,"max":0.4652},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:RTX 5090:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.6347,"p25":0.6347,"median":0.6347,"p75":0.6347,"max":0.6347},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:RTX 6000 Ada:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.66835,"p25":0.66835,"median":0.66835,"p75":0.66835,"max":0.66835},"origin":"live"}
+{"date":"2026-12-07","dataset":"gpu","key":"gpu:RTX PRO 6000:marketplace","metric":"perGpuHour","stats":{"n":2,"min":1.5452,"p25":1.55945,"median":1.5737,"p75":1.58795,"max":1.6022},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:cloud-platform","metric":"input","stats":{"n":627,"min":0.035,"p25":0.175,"median":0.52,"p75":2,"max":16},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:cloud-platform","metric":"output","stats":{"n":627,"min":0.04,"p25":0.5,"median":2.22,"p75":10,"max":80},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:direct","metric":"input","stats":{"n":341,"min":0.0375,"p25":0.3,"median":1.25,"p75":2,"max":30},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:direct","metric":"output","stats":{"n":341,"min":0.1,"p25":1.25,"median":3.96,"p75":10,"max":100},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:openrouter","metric":"input","stats":{"n":437,"min":0.007,"p25":0.15,"median":0.5,"p75":2,"max":30},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:openrouter","metric":"output","stats":{"n":437,"min":0.03,"p25":0.6,"median":2.2,"p75":9,"max":180},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:third-party-host","metric":"input","stats":{"n":869,"min":0.001,"p25":0.15,"median":0.3,"p75":0.9,"max":16.5},"origin":"live"}
+{"date":"2026-12-07","dataset":"token","key":"token:third-party-host","metric":"output","stats":{"n":869,"min":0.001,"p25":0.24,"median":0.9,"p75":2.25,"max":82.5},"origin":"live"}
