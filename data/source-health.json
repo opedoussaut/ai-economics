@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-09T11:32:20.253Z",
+ "updatedAt": "2026-12-09T12:02:35.074Z",
  "sources": {
   "litellm": {
    "id": "litellm",
@@ -34,12 +34,12 @@
   },
   "vast": {
    "id": "vast",
-   "lastAttemptAt": "2026-12-08T23:48:45.479Z",
-   "lastSuccessAt": "2026-12-08T23:48:47.794Z",
+   "lastAttemptAt": "2026-12-09T12:02:32.636Z",
+   "lastSuccessAt": "2026-12-09T12:02:35.074Z",
    "lastStatus": "ok",
    "lastError": null,
-   "recordCount": 15,
-   "durationMs": 2315,
+   "recordCount": 14,
+   "durationMs": 2438,
    "consecutiveFailures": 0
   },
   "ecb-fx": {
@@ -54,6 +54,16 @@
   }
  },
  "jobs": [
+  {
+   "id": "vast@2026-12-09T12:02:32.636Z",
+   "sourceId": "vast",
+   "startedAt": "2026-12-09T12:02:32.636Z",
+   "finishedAt": "2026-12-09T12:02:35.074Z",
+   "status": "ok",
+   "recordCount": 14,
+   "changes": 40,
+   "error": null
+  },
   {
    "id": "azure@2026-12-09T11:32:18.500Z",
    "sourceId": "azure",
@@ -3042,16 +3052,6 @@
    "status": "ok",
    "recordCount": 265,
    "changes": 0,
-   "error": null
-  },
-  {
-   "id": "openrouter@2026-11-06T06:53:15.846Z",
-   "sourceId": "openrouter",
-   "startedAt": "2026-11-06T06:53:15.846Z",
-   "finishedAt": "2026-11-06T06:53:15.938Z",
-   "status": "ok",
-   "recordCount": 446,
-   "changes": 38,
    "error": null
   }
  ]
