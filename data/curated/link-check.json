@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T15:48:17.210Z",
+ "checkedAt": "2026-12-14T21:15:18.354Z",
  "results": {
   "langfuse": [
    {
@@ -141,6 +141,40 @@
     "error": null
    }
   ],
+  "nsight-systems": [
+   {
+    "url": "https://developer.nvidia.com/nsight-systems",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://docs.nvidia.com/nsight-systems/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "pytorch-profiler": [
+   {
+    "url": "https://pytorch.org/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://docs.pytorch.org/docs/stable/profiler.html",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/pytorch/pytorch",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
   "grafana": [
    {
     "url": "https://grafana.com/",
@@ -181,35 +215,41 @@
     "error": null
    }
   ],
-  "nsight-systems": [
+  "langsmith": [
    {
-    "url": "https://developer.nvidia.com/nsight-systems",
+    "url": "https://www.langchain.com/langsmith",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://docs.nvidia.com/nsight-systems/",
+    "url": "https://docs.langchain.com/langsmith/home",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/langchain-ai/langsmith-sdk",
     "status": 200,
     "ok": true,
     "error": null
    }
   ],
-  "pytorch-profiler": [
+  "comet": [
    {
-    "url": "https://pytorch.org/",
+    "url": "https://www.comet.com/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://docs.pytorch.org/docs/stable/profiler.html",
+    "url": "https://www.comet.com/docs/v2/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/pytorch/pytorch",
+    "url": "https://github.com/comet-ml/opik",
     "status": 200,
     "ok": true,
     "error": null
@@ -255,41 +295,21 @@
     "error": null
    }
   ],
-  "langsmith": [
+  "llm-d": [
    {
-    "url": "https://www.langchain.com/langsmith",
+    "url": "https://llm-d.ai/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://docs.langchain.com/langsmith/home",
+    "url": "https://llm-d.ai/docs/dev/operations/observability/inference-cost",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/langchain-ai/langsmith-sdk",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "comet": [
-   {
-    "url": "https://www.comet.com/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://www.comet.com/docs/v2/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/comet-ml/opik",
+    "url": "https://github.com/llm-d/llm-d",
     "status": 200,
     "ok": true,
     "error": null
@@ -369,55 +389,35 @@
     "error": null
    }
   ],
-  "triton-metrics": [
+  "codecarbon": [
    {
-    "url": "https://developer.nvidia.com/triton-inference-server",
+    "url": "https://codecarbon.io/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/metrics.html",
+    "url": "https://mlco2.github.io/codecarbon/",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/triton-inference-server/server",
+    "url": "https://github.com/mlco2/codecarbon",
     "status": 200,
     "ok": true,
     "error": null
    }
   ],
-  "llm-d": [
+  "hf-trl": [
    {
-    "url": "https://llm-d.ai/",
+    "url": "https://huggingface.co/docs/trl/index",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://llm-d.ai/docs/dev/operations/observability/inference-cost",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/llm-d/llm-d",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "zeus": [
-   {
-    "url": "https://ml.energy/zeus/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/ml-energy/zeus",
+    "url": "https://github.com/huggingface/trl",
     "status": 200,
     "ok": true,
     "error": null
@@ -443,40 +443,6 @@
     "error": null
    }
   ],
-  "hf-trl": [
-   {
-    "url": "https://huggingface.co/docs/trl/index",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/huggingface/trl",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
-  "codecarbon": [
-   {
-    "url": "https://codecarbon.io/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://mlco2.github.io/codecarbon/",
-    "status": 200,
-    "ok": true,
-    "error": null
-   },
-   {
-    "url": "https://github.com/mlco2/codecarbon",
-    "status": 200,
-    "ok": true,
-    "error": null
-   }
-  ],
   "otel-genai": [
    {
     "url": "https://opentelemetry.io/",
@@ -492,6 +458,40 @@
    },
    {
     "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "tensorboard": [
+   {
+    "url": "https://www.tensorflow.org/tensorboard",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://www.tensorflow.org/tensorboard/get_started",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/tensorflow/tensorboard",
+    "status": 200,
+    "ok": true,
+    "error": null
+   }
+  ],
+  "zeus": [
+   {
+    "url": "https://ml.energy/zeus/",
+    "status": 200,
+    "ok": true,
+    "error": null
+   },
+   {
+    "url": "https://github.com/ml-energy/zeus",
     "status": 200,
     "ok": true,
     "error": null
@@ -517,21 +517,21 @@
     "error": null
    }
   ],
-  "tensorboard": [
+  "triton-metrics": [
    {
-    "url": "https://www.tensorflow.org/tensorboard",
+    "url": "https://developer.nvidia.com/triton-inference-server",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://www.tensorflow.org/tensorboard/get_started",
+    "url": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/metrics.html",
     "status": 200,
     "ok": true,
     "error": null
    },
    {
-    "url": "https://github.com/tensorflow/tensorboard",
+    "url": "https://github.com/triton-inference-server/server",
     "status": 200,
     "ok": true,
     "error": null
