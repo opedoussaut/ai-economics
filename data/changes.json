@@ -1,5 +1,115 @@
 [
  {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:meta/muse-glimmer-1.5",
+  "label": "OpenRouter · meta/muse-glimmer-1.5",
+  "kind": "new",
+  "field": null,
+  "oldValue": null,
+  "newValue": null,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen4-35b-a3b:batch",
+  "label": "OpenRouter · qwen/qwen4-35b-a3b:batch",
+  "kind": "new",
+  "field": null,
+  "oldValue": null,
+  "newValue": null,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.6-35b-a3b",
+  "label": "OpenRouter · qwen/qwen3.6-35b-a3b",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.117,
+  "newValue": 0.12,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.6-35b-a3b",
+  "label": "OpenRouter · qwen/qwen3.6-35b-a3b",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.878,
+  "newValue": 0.9,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.6-35b-a3b",
+  "label": "OpenRouter · qwen/qwen3.6-35b-a3b",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.105,
+  "newValue": 0.108,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.5-9b",
+  "label": "OpenRouter · qwen/qwen3.5-9b",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.085,
+  "newValue": 0.049,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.5-9b",
+  "label": "OpenRouter · qwen/qwen3.5-9b",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.125,
+  "newValue": 0.072,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.5-9b",
+  "label": "OpenRouter · qwen/qwen3.5-9b",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.0765,
+  "newValue": 0.044,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:google/gemma-3-27b-it",
+  "label": "OpenRouter · google/gemma-3-27b-it",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.45,
+  "newValue": 0.16,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-19T12:18:45.274Z",
+  "dataset": "token",
+  "offeringId": "openrouter:google/gemma-3-27b-it",
+  "label": "OpenRouter · google/gemma-3-27b-it",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.04,
+  "newValue": null,
+  "sourceId": "openrouter"
+ },
+ {
   "at": "2026-12-19T09:40:29.505Z",
   "dataset": "gpu",
   "offeringId": "vast:H100 SXM",
@@ -21888,115 +21998,5 @@
   "oldValue": 1.0287,
   "newValue": 0.89,
   "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-07T08:21:57.092Z",
-  "dataset": "token",
-  "offeringId": "openrouter:baidu/ernie-5.5-flash-preview:free",
-  "label": "OpenRouter · baidu/ernie-5.5-flash-preview:free",
-  "kind": "delisted",
-  "field": null,
-  "oldValue": null,
-  "newValue": null,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 SXM",
-  "label": "Vast.ai marketplace · H100 SXM 80GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 2.1622,
-  "newValue": 2.3369,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 SXM",
-  "label": "Vast.ai marketplace · H100 SXM 80GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 3.90875,
-  "newValue": 4.03625,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 PCIE",
-  "label": "Vast.ai marketplace · H100 PCIe 80GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 2.5356,
-  "newValue": 2.535,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 PCIE",
-  "label": "Vast.ai marketplace · H100 PCIe 80GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "min",
-  "oldValue": 2.5344,
-  "newValue": 2.3464,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 PCIE",
-  "label": "Vast.ai marketplace · H100 PCIe 80GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 2.6367,
-  "newValue": 2.58615,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 NVL",
-  "label": "Vast.ai marketplace · H100 NVL 94GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 3.2862,
-  "newValue": 3.6859,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 NVL",
-  "label": "Vast.ai marketplace · H100 NVL 94GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "min",
-  "oldValue": 2.9356,
-  "newValue": 3.3748,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 NVL",
-  "label": "Vast.ai marketplace · H100 NVL 94GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 3.3756,
-  "newValue": 3.73415,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-07T00:42:13.707Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H200",
-  "label": "Vast.ai marketplace · H200 SXM 141GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 4.70935,
-  "newValue": 4.7728,
-  "sourceId": "vast"
  }
 ]
