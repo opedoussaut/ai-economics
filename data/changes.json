@@ -1,5 +1,71 @@
 [
  {
+  "at": "2026-12-20T12:26:02.431Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0",
+  "label": "OpenRouter · amazon/ergo-1.0",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.78,
+  "newValue": 1,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-20T12:26:02.431Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0",
+  "label": "OpenRouter · amazon/ergo-1.0",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 2.34,
+  "newValue": 3,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-20T12:26:02.431Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0",
+  "label": "OpenRouter · amazon/ergo-1.0",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.02574,
+  "newValue": 0.03,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-20T12:26:02.431Z",
+  "dataset": "token",
+  "offeringId": "openrouter:moonshotai/kimi-k2.5",
+  "label": "OpenRouter · moonshotai/kimi-k2.5",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.6,
+  "newValue": 0.5,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-20T12:26:02.431Z",
+  "dataset": "token",
+  "offeringId": "openrouter:moonshotai/kimi-k2.5",
+  "label": "OpenRouter · moonshotai/kimi-k2.5",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 3,
+  "newValue": 2.5,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-20T12:26:02.431Z",
+  "dataset": "token",
+  "offeringId": "openrouter:moonshotai/kimi-k2.5",
+  "label": "OpenRouter · moonshotai/kimi-k2.5",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": null,
+  "newValue": 0.15,
+  "sourceId": "openrouter"
+ },
+ {
   "at": "2026-12-20T05:42:39.980Z",
   "dataset": "gpu",
   "offeringId": "vast:H100 SXM",
@@ -21931,72 +21997,6 @@
   "field": "input",
   "oldValue": 0.04455,
   "newValue": 0.09,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-08T18:36:01.978Z",
-  "dataset": "token",
-  "offeringId": "openrouter:google/gemma-4-26b-a4b-it",
-  "label": "OpenRouter · google/gemma-4-26b-a4b-it",
-  "kind": "price-change",
-  "field": "output",
-  "oldValue": 0.16335,
-  "newValue": 0.27,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-08T18:36:01.978Z",
-  "dataset": "token",
-  "offeringId": "openrouter:google/gemma-4-26b-a4b-it",
-  "label": "OpenRouter · google/gemma-4-26b-a4b-it",
-  "kind": "price-change",
-  "field": "cacheRead",
-  "oldValue": 0.0125,
-  "newValue": 0.045,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-08T18:36:01.978Z",
-  "dataset": "token",
-  "offeringId": "openrouter:google/gemma-4-26b-a4b-it:tee",
-  "label": "OpenRouter · google/gemma-4-26b-a4b-it:tee",
-  "kind": "price-change",
-  "field": "input",
-  "oldValue": 0.045,
-  "newValue": 0.0433,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-08T18:36:01.978Z",
-  "dataset": "token",
-  "offeringId": "openrouter:google/gemma-4-26b-a4b-it:tee",
-  "label": "OpenRouter · google/gemma-4-26b-a4b-it:tee",
-  "kind": "price-change",
-  "field": "output",
-  "oldValue": 0.165,
-  "newValue": 0.159,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-08T18:36:01.978Z",
-  "dataset": "token",
-  "offeringId": "openrouter:google/gemma-4-26b-a4b-it:tee",
-  "label": "OpenRouter · google/gemma-4-26b-a4b-it:tee",
-  "kind": "price-change",
-  "field": "cacheRead",
-  "oldValue": 0.0045,
-  "newValue": 0.00433,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-08T18:36:01.978Z",
-  "dataset": "token",
-  "offeringId": "openrouter:google/gemma-4-31b-it:tee",
-  "label": "OpenRouter · google/gemma-4-31b-it:tee",
-  "kind": "new",
-  "field": null,
-  "oldValue": null,
-  "newValue": null,
   "sourceId": "openrouter"
  }
 ]
