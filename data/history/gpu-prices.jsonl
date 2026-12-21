@@ -2662,3 +2662,18 @@
 {"offeringId":"vast:RTX 6000Ada","observedAt":"2026-12-21T00:45:43.806Z","hash":"ae68664e070f465f","origin":"live","values":{"median":0.76985,"min":0.5393,"p75":0.867825}}
 {"offeringId":"vast:RTX 5090","observedAt":"2026-12-21T00:45:43.806Z","hash":"eba3cf5f2c522a6e","origin":"live","values":{"median":0.66775,"min":0.3956,"p75":0.75335}}
 {"offeringId":"vast:RTX 4090","observedAt":"2026-12-21T00:45:43.806Z","hash":"abf714fb9003499c","origin":"live","values":{"median":0.45545,"min":0.3554,"p75":0.5352}}
+{"offeringId":"vast:H100 SXM","observedAt":"2026-12-21T06:28:48.375Z","hash":"33f864c1122166ad","origin":"live","values":{"median":2.8382,"min":1.7339,"p75":3.309875}}
+{"offeringId":"vast:H100 PCIE","observedAt":"2026-12-21T06:28:48.375Z","hash":"83ab511ff5ae97b3","origin":"live","values":{"median":2.6022,"min":2.5344,"p75":2.6689}}
+{"offeringId":"vast:H100 NVL","observedAt":"2026-12-21T06:28:48.375Z","hash":"ff971f719582834f","origin":"live","values":{"median":3.3756,"min":2.6272,"p75":3.4022}}
+{"offeringId":"vast:H200","observedAt":"2026-12-21T06:28:48.375Z","hash":"3c88cda8173ba317","origin":"live","values":{"median":4.6058,"min":4.0167,"p75":4.7711}}
+{"offeringId":"vast:H200 NVL","observedAt":"2026-12-21T06:28:48.375Z","hash":"27630caa029b2b9a","origin":"live","values":{"median":4.0028,"min":3.3444,"p75":4.2539}}
+{"offeringId":"vast:B200","observedAt":"2026-12-21T06:28:48.375Z","hash":"cf8b24a2fc3017f8","origin":"live","values":{"median":7.50235,"min":7.0977,"p75":7.813375}}
+{"offeringId":"vast:B300","observedAt":"2026-12-21T06:28:48.375Z","hash":"23758f2fc3b44f75","origin":"live","values":{"median":9.4428,"min":9.0002,"p75":9.8769}}
+{"offeringId":"vast:A100 SXM4","observedAt":"2026-12-21T06:28:48.375Z","hash":"032308d8eb4e55ad","origin":"live","values":{"median":0.927,"min":0.4007,"p75":1.29495}}
+{"offeringId":"vast:A100 PCIE","observedAt":"2026-12-21T06:28:48.375Z","hash":"78ec3797f3f48f88","origin":"live","values":{"median":0.6691,"min":0.3544,"p75":0.87525}}
+{"offeringId":"vast:L40S","observedAt":"2026-12-21T06:28:48.375Z","hash":"3e1eb9d643fe0a90","origin":"live","values":{"median":0.62185,"min":0.6007,"p75":0.7341}}
+{"offeringId":"vast:RTX PRO 6000 S","observedAt":"2026-12-21T06:28:48.375Z","hash":"0a1a0a07168197a0","origin":"live","values":{"median":1.6007,"min":1.337,"p75":1.62705}}
+{"offeringId":"vast:RTX PRO 6000 WS","observedAt":"2026-12-21T06:28:48.375Z","hash":"36db7ae0b3583db6","origin":"live","values":{"median":1.47,"min":1.2011,"p75":1.73605}}
+{"offeringId":"vast:RTX 6000Ada","observedAt":"2026-12-21T06:28:48.375Z","hash":"84e6da3c83fb1eaf","origin":"live","values":{"median":0.64055,"min":0.5393,"p75":0.80235}}
+{"offeringId":"vast:RTX 5090","observedAt":"2026-12-21T06:28:48.375Z","hash":"ed06e110aa98d4c3","origin":"live","values":{"median":0.6437,"min":0.4477,"p75":0.73445}}
+{"offeringId":"vast:RTX 4090","observedAt":"2026-12-21T06:28:48.375Z","hash":"e06c77f20a5b721d","origin":"live","values":{"median":0.44555,"min":0.3344,"p75":0.470575}}
