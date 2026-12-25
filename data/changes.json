@@ -1,5 +1,60 @@
 [
  {
+  "at": "2026-12-25T13:55:20.870Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0:batch",
+  "label": "OpenRouter · amazon/ergo-1.0:batch",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.5,
+  "newValue": 0.485,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-25T13:55:20.870Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0:batch",
+  "label": "OpenRouter · amazon/ergo-1.0:batch",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 1.366,
+  "newValue": 1.466,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-25T13:55:20.870Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.5-plus-20260420",
+  "label": "OpenRouter · qwen/qwen3.5-plus-20260420",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": null,
+  "newValue": 0.03,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-25T13:55:20.870Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.6-flash",
+  "label": "OpenRouter · qwen/qwen3.6-flash",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": null,
+  "newValue": 0.01875,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-25T13:55:20.870Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3.6-plus",
+  "label": "OpenRouter · qwen/qwen3.6-plus",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": null,
+  "newValue": 0.0325,
+  "sourceId": "openrouter"
+ },
+ {
   "at": "2026-12-25T11:09:21.935Z",
   "dataset": "gpu",
   "offeringId": "vast:H100 SXM",
@@ -21942,61 +21997,6 @@
   "field": "min",
   "oldValue": 2.3889,
   "newValue": 2.0689,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-20T00:05:45.389Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H100 NVL",
-  "label": "Vast.ai marketplace · H100 NVL 94GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 3.3664,
-  "newValue": 3.2693,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-20T00:05:45.389Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H200",
-  "label": "Vast.ai marketplace · H200 SXM 141GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 4.6066,
-  "newValue": 4.6065,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-20T00:05:45.389Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H200",
-  "label": "Vast.ai marketplace · H200 SXM 141GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "min",
-  "oldValue": 3.4905,
-  "newValue": 3.4247,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-20T00:05:45.389Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H200",
-  "label": "Vast.ai marketplace · H200 SXM 141GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 4.869375,
-  "newValue": 4.820425,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-20T00:05:45.389Z",
-  "dataset": "gpu",
-  "offeringId": "vast:H200 NVL",
-  "label": "Vast.ai marketplace · H200 NVL 141GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 4.00145,
-  "newValue": 4.0009,
   "sourceId": "vast"
  }
 ]
