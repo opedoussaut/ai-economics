@@ -1567,7 +1567,7 @@
 {"date":"2026-12-25","dataset":"token","key":"token:cloud-platform","metric":"output","stats":{"n":638,"min":0.04,"p25":0.5,"median":2.4,"p75":10,"max":80},"origin":"live"}
 {"date":"2026-12-25","dataset":"token","key":"token:direct","metric":"input","stats":{"n":354,"min":0.0375,"p25":0.3,"median":1.25,"p75":2,"max":30},"origin":"live"}
 {"date":"2026-12-25","dataset":"token","key":"token:direct","metric":"output","stats":{"n":354,"min":0.1,"p25":1.2,"median":3.98,"p75":10,"max":100},"origin":"live"}
-{"date":"2026-12-25","dataset":"token","key":"token:openrouter","metric":"input","stats":{"n":459,"min":0.013,"p25":0.15,"median":0.5,"p75":2,"max":40},"origin":"live"}
-{"date":"2026-12-25","dataset":"token","key":"token:openrouter","metric":"output","stats":{"n":459,"min":0.03,"p25":0.6,"median":2.25,"p75":9,"max":200},"origin":"live"}
-{"date":"2026-12-25","dataset":"token","key":"token:third-party-host","metric":"input","stats":{"n":926,"min":0.001,"p25":0.15,"median":0.3,"p75":0.9,"max":16.5},"origin":"live"}
-{"date":"2026-12-25","dataset":"token","key":"token:third-party-host","metric":"output","stats":{"n":926,"min":0.001,"p25":0.2625,"median":0.9,"p75":2.4,"max":82.5},"origin":"live"}
+{"date":"2026-12-25","dataset":"token","key":"token:openrouter","metric":"input","stats":{"n":460,"min":0.02,"p25":0.15,"median":0.5,"p75":2,"max":40},"origin":"live"}
+{"date":"2026-12-25","dataset":"token","key":"token:openrouter","metric":"output","stats":{"n":460,"min":0.03,"p25":0.58875,"median":2.2,"p75":9,"max":200},"origin":"live"}
+{"date":"2026-12-25","dataset":"token","key":"token:third-party-host","metric":"input","stats":{"n":927,"min":0.001,"p25":0.15,"median":0.3,"p75":0.9,"max":16.5},"origin":"live"}
+{"date":"2026-12-25","dataset":"token","key":"token:third-party-host","metric":"output","stats":{"n":927,"min":0.001,"p25":0.265,"median":0.9,"p75":2.4,"max":82.5},"origin":"live"}
