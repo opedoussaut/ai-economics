@@ -1,5 +1,60 @@
 [
  {
+  "at": "2026-12-26T13:14:01.551Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.13,
+  "newValue": 0.05,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-26T13:14:01.551Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.59,
+  "newValue": 0.24,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-26T13:14:01.551Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.002,
+  "newValue": 0.018,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-26T13:14:01.551Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+  "label": "OpenRouter · qwen/qwen3-30b-a3b-instruct-2507",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.1,
+  "newValue": 0.09,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-26T13:14:01.551Z",
+  "dataset": "token",
+  "offeringId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+  "label": "OpenRouter · qwen/qwen3-30b-a3b-instruct-2507",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.1,
+  "newValue": null,
+  "sourceId": "openrouter"
+ },
+ {
   "at": "2026-12-26T10:40:05.508Z",
   "dataset": "gpu",
   "offeringId": "vast:H100 SXM",
@@ -21942,61 +21997,6 @@
   "field": "cacheRead",
   "oldValue": 0,
   "newValue": 0.002,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-20T21:40:33.657Z",
-  "dataset": "token",
-  "offeringId": "openrouter:minimax/minimax-m3.1-flash",
-  "label": "OpenRouter · minimax/minimax-m3.1-flash",
-  "kind": "price-change",
-  "field": "input",
-  "oldValue": 0.15,
-  "newValue": 0.075,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-20T21:40:33.657Z",
-  "dataset": "token",
-  "offeringId": "openrouter:minimax/minimax-m3.1-flash",
-  "label": "OpenRouter · minimax/minimax-m3.1-flash",
-  "kind": "price-change",
-  "field": "output",
-  "oldValue": 0.6,
-  "newValue": 0.3,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-20T21:40:33.657Z",
-  "dataset": "token",
-  "offeringId": "openrouter:minimax/minimax-m3.1-flash",
-  "label": "OpenRouter · minimax/minimax-m3.1-flash",
-  "kind": "price-change",
-  "field": "cacheRead",
-  "oldValue": 0.015,
-  "newValue": 0.0075,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-20T21:40:33.657Z",
-  "dataset": "token",
-  "offeringId": "openrouter:qwen/qwen3.6-35b-a3b",
-  "label": "OpenRouter · qwen/qwen3.6-35b-a3b",
-  "kind": "price-change",
-  "field": "input",
-  "oldValue": 0.12,
-  "newValue": 0.117,
-  "sourceId": "openrouter"
- },
- {
-  "at": "2026-12-20T21:40:33.657Z",
-  "dataset": "token",
-  "offeringId": "openrouter:qwen/qwen3.6-35b-a3b",
-  "label": "OpenRouter · qwen/qwen3.6-35b-a3b",
-  "kind": "price-change",
-  "field": "output",
-  "oldValue": 0.9,
-  "newValue": 0.878,
   "sourceId": "openrouter"
  }
 ]
