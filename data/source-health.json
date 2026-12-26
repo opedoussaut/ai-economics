@@ -1,35 +1,35 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-26T17:52:09.268Z",
+ "updatedAt": "2026-12-26T21:55:38.512Z",
  "sources": {
   "litellm": {
    "id": "litellm",
-   "lastAttemptAt": "2026-12-26T13:14:01.270Z",
-   "lastSuccessAt": "2026-12-26T13:14:01.551Z",
+   "lastAttemptAt": "2026-12-26T21:55:36.066Z",
+   "lastSuccessAt": "2026-12-26T21:55:36.418Z",
    "lastStatus": "ok",
    "lastError": null,
    "recordCount": 1951,
-   "durationMs": 281,
+   "durationMs": 352,
    "consecutiveFailures": 0
   },
   "openrouter": {
    "id": "openrouter",
-   "lastAttemptAt": "2026-12-26T13:14:01.551Z",
-   "lastSuccessAt": "2026-12-26T13:14:01.693Z",
+   "lastAttemptAt": "2026-12-26T21:55:36.418Z",
+   "lastSuccessAt": "2026-12-26T21:55:36.510Z",
    "lastStatus": "ok",
    "lastError": null,
-   "recordCount": 482,
-   "durationMs": 142,
+   "recordCount": 484,
+   "durationMs": 92,
    "consecutiveFailures": 0
   },
   "azure": {
    "id": "azure",
-   "lastAttemptAt": "2026-12-26T13:14:01.693Z",
-   "lastSuccessAt": "2026-12-26T13:14:03.489Z",
+   "lastAttemptAt": "2026-12-26T21:55:36.510Z",
+   "lastSuccessAt": "2026-12-26T21:55:38.512Z",
    "lastStatus": "ok",
    "lastError": null,
    "recordCount": 267,
-   "durationMs": 1796,
+   "durationMs": 2002,
    "consecutiveFailures": 0
   },
   "vast": {
@@ -54,6 +54,36 @@
   }
  },
  "jobs": [
+  {
+   "id": "azure@2026-12-26T21:55:36.510Z",
+   "sourceId": "azure",
+   "startedAt": "2026-12-26T21:55:36.510Z",
+   "finishedAt": "2026-12-26T21:55:38.512Z",
+   "status": "ok",
+   "recordCount": 267,
+   "changes": 0,
+   "error": null
+  },
+  {
+   "id": "openrouter@2026-12-26T21:55:36.418Z",
+   "sourceId": "openrouter",
+   "startedAt": "2026-12-26T21:55:36.418Z",
+   "finishedAt": "2026-12-26T21:55:36.510Z",
+   "status": "ok",
+   "recordCount": 484,
+   "changes": 23,
+   "error": null
+  },
+  {
+   "id": "litellm@2026-12-26T21:55:36.066Z",
+   "sourceId": "litellm",
+   "startedAt": "2026-12-26T21:55:36.066Z",
+   "finishedAt": "2026-12-26T21:55:36.418Z",
+   "status": "ok",
+   "recordCount": 1951,
+   "changes": 0,
+   "error": null
+  },
   {
    "id": "vast@2026-12-26T17:52:07.178Z",
    "sourceId": "vast",
@@ -3022,36 +3052,6 @@
    "status": "ok",
    "recordCount": 1849,
    "changes": 1,
-   "error": null
-  },
-  {
-   "id": "vast@2026-11-23T13:42:55.884Z",
-   "sourceId": "vast",
-   "startedAt": "2026-11-23T13:42:55.884Z",
-   "finishedAt": "2026-11-23T13:42:57.257Z",
-   "status": "ok",
-   "recordCount": 14,
-   "changes": 42,
-   "error": null
-  },
-  {
-   "id": "azure@2026-11-23T07:45:22.960Z",
-   "sourceId": "azure",
-   "startedAt": "2026-11-23T07:45:22.960Z",
-   "finishedAt": "2026-11-23T07:45:25.109Z",
-   "status": "ok",
-   "recordCount": 265,
-   "changes": 0,
-   "error": null
-  },
-  {
-   "id": "openrouter@2026-11-23T07:45:22.806Z",
-   "sourceId": "openrouter",
-   "startedAt": "2026-11-23T07:45:22.806Z",
-   "finishedAt": "2026-11-23T07:45:22.960Z",
-   "status": "ok",
-   "recordCount": 469,
-   "changes": 25,
    "error": null
   }
  ]
