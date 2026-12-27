@@ -1,5 +1,115 @@
 [
  {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash-1214:batch",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.02,
+  "newValue": 0.023,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash-1214:batch",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.115,
+  "newValue": 0.135,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0:batch",
+  "label": "OpenRouter · amazon/ergo-1.0:batch",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.485,
+  "newValue": 0.5,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:amazon/ergo-1.0:batch",
+  "label": "OpenRouter · amazon/ergo-1.0:batch",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 1.466,
+  "newValue": 1.337,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:minimax/minimax-m3.1-flash",
+  "label": "OpenRouter · minimax/minimax-m3.1-flash",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.15,
+  "newValue": 0.075,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:minimax/minimax-m3.1-flash",
+  "label": "OpenRouter · minimax/minimax-m3.1-flash",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.6,
+  "newValue": 0.3,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:minimax/minimax-m3.1-flash",
+  "label": "OpenRouter · minimax/minimax-m3.1-flash",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.015,
+  "newValue": 0.0075,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash-1017",
+  "kind": "price-change",
+  "field": "input",
+  "oldValue": 0.04,
+  "newValue": 0.098,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash-1017",
+  "kind": "price-change",
+  "field": "output",
+  "oldValue": 0.3,
+  "newValue": 0.294,
+  "sourceId": "openrouter"
+ },
+ {
+  "at": "2026-12-27T22:21:31.885Z",
+  "dataset": "token",
+  "offeringId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+  "label": "OpenRouter · deepseek/deepseek-v4.1-flash-1017",
+  "kind": "price-change",
+  "field": "cacheRead",
+  "oldValue": 0.0111,
+  "newValue": 0.0029,
+  "sourceId": "openrouter"
+ },
+ {
   "at": "2026-12-27T20:08:04.489Z",
   "dataset": "gpu",
   "offeringId": "vast:H100 SXM",
@@ -21887,116 +21997,6 @@
   "field": "p75",
   "oldValue": 1.055,
   "newValue": 0.9878,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:A100 PCIE",
-  "label": "Vast.ai marketplace · A100 PCIe · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 0.84855,
-  "newValue": 0.8689,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:A100 PCIE",
-  "label": "Vast.ai marketplace · A100 PCIe · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "min",
-  "oldValue": 0.5348,
-  "newValue": 0.3689,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:A100 PCIE",
-  "label": "Vast.ai marketplace · A100 PCIe · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 1.00325,
-  "newValue": 1.04965,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:L40S",
-  "label": "Vast.ai marketplace · L40S 48GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 0.7339,
-  "newValue": 0.7215,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:L40S",
-  "label": "Vast.ai marketplace · L40S 48GB · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 0.76835,
-  "newValue": 0.73385,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:RTX PRO 6000 S",
-  "label": "Vast.ai marketplace · RTX PRO 6000 Server · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 1.6005,
-  "newValue": 1.5241,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:RTX PRO 6000 S",
-  "label": "Vast.ai marketplace · RTX PRO 6000 Server · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "min",
-  "oldValue": 1.337,
-  "newValue": 1.2825,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:RTX PRO 6000 S",
-  "label": "Vast.ai marketplace · RTX PRO 6000 Server · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "p75",
-  "oldValue": 1.7339,
-  "newValue": 1.73375,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:RTX PRO 6000 WS",
-  "label": "Vast.ai marketplace · RTX PRO 6000 Workstation · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "median",
-  "oldValue": 1.4683,
-  "newValue": 1.4726,
-  "sourceId": "vast"
- },
- {
-  "at": "2026-12-22T10:51:03.077Z",
-  "dataset": "gpu",
-  "offeringId": "vast:RTX PRO 6000 WS",
-  "label": "Vast.ai marketplace · RTX PRO 6000 Workstation · global (mixed host locations)",
-  "kind": "price-change",
-  "field": "min",
-  "oldValue": 1.2324,
-  "newValue": 1.1344,
   "sourceId": "vast"
  }
 ]
