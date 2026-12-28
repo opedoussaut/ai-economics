@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-27T22:21:33.295Z",
+ "updatedAt": "2026-12-28T01:44:27.130Z",
  "sources": {
   "litellm": {
    "id": "litellm",
@@ -34,12 +34,12 @@
   },
   "vast": {
    "id": "vast",
-   "lastAttemptAt": "2026-12-27T20:08:04.489Z",
-   "lastSuccessAt": "2026-12-27T20:08:07.230Z",
+   "lastAttemptAt": "2026-12-28T01:44:25.180Z",
+   "lastSuccessAt": "2026-12-28T01:44:27.130Z",
    "lastStatus": "ok",
    "lastError": null,
    "recordCount": 15,
-   "durationMs": 2741,
+   "durationMs": 1950,
    "consecutiveFailures": 0
   },
   "ecb-fx": {
@@ -54,6 +54,16 @@
   }
  },
  "jobs": [
+  {
+   "id": "vast@2026-12-28T01:44:25.180Z",
+   "sourceId": "vast",
+   "startedAt": "2026-12-28T01:44:25.180Z",
+   "finishedAt": "2026-12-28T01:44:27.130Z",
+   "status": "ok",
+   "recordCount": 15,
+   "changes": 42,
+   "error": null
+  },
   {
    "id": "azure@2026-12-27T22:21:31.994Z",
    "sourceId": "azure",
@@ -3042,16 +3052,6 @@
    "status": "ok",
    "recordCount": 1853,
    "changes": 4,
-   "error": null
-  },
-  {
-   "id": "ecb-fx@2026-11-25T00:34:41.383Z",
-   "sourceId": "ecb-fx",
-   "startedAt": "2026-11-25T00:34:41.383Z",
-   "finishedAt": "2026-11-25T00:34:42.371Z",
-   "status": "ok",
-   "recordCount": 29,
-   "changes": 0,
    "error": null
   }
  ]
