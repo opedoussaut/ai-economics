@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-30T21:59:35.712Z",
+ "updatedAt": "2026-12-31T00:07:25.921Z",
  "sources": {
   "litellm": {
    "id": "litellm",
@@ -34,12 +34,12 @@
   },
   "vast": {
    "id": "vast",
-   "lastAttemptAt": "2026-12-30T21:10:09.465Z",
-   "lastSuccessAt": "2026-12-30T21:10:11.832Z",
+   "lastAttemptAt": "2026-12-31T00:07:23.673Z",
+   "lastSuccessAt": "2026-12-31T00:07:25.920Z",
    "lastStatus": "ok",
    "lastError": null,
-   "recordCount": 15,
-   "durationMs": 2366,
+   "recordCount": 14,
+   "durationMs": 2247,
    "consecutiveFailures": 0
   },
   "ecb-fx": {
@@ -54,6 +54,16 @@
   }
  },
  "jobs": [
+  {
+   "id": "vast@2026-12-31T00:07:23.673Z",
+   "sourceId": "vast",
+   "startedAt": "2026-12-31T00:07:23.673Z",
+   "finishedAt": "2026-12-31T00:07:25.920Z",
+   "status": "ok",
+   "recordCount": 14,
+   "changes": 39,
+   "error": null
+  },
   {
    "id": "ecb-fx@2026-12-30T21:59:35.308Z",
    "sourceId": "ecb-fx",
@@ -3041,16 +3051,6 @@
    "finishedAt": "2026-11-28T07:55:40.139Z",
    "status": "ok",
    "recordCount": 1858,
-   "changes": 0,
-   "error": null
-  },
-  {
-   "id": "ecb-fx@2026-11-28T00:00:15.785Z",
-   "sourceId": "ecb-fx",
-   "startedAt": "2026-11-28T00:00:15.785Z",
-   "finishedAt": "2026-11-28T00:00:16.372Z",
-   "status": "ok",
-   "recordCount": 29,
    "changes": 0,
    "error": null
   }
