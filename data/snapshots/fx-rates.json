@@ -3,7 +3,7 @@
  "source": "ECB euro reference rates",
  "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
  "rateDate": "2026-12-31",
- "fetchedAt": "2026-12-31T21:50:07.123Z",
+ "fetchedAt": "2027-01-01T22:08:16.994Z",
  "eurRates": {
   "USD": 1.0585,
   "JPY": 172.11,
