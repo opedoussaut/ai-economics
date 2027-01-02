@@ -1733,20 +1733,20 @@
 {"date":"2027-01-01","dataset":"token","key":"token:third-party-host","metric":"input","stats":{"n":938,"min":0.001,"p25":0.15,"median":0.3,"p75":0.9,"max":16.5},"origin":"live"}
 {"date":"2027-01-01","dataset":"token","key":"token:third-party-host","metric":"output","stats":{"n":938,"min":0.001,"p25":0.28,"median":0.9,"p75":2.4,"max":82.5},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:A100:cloud-list","metric":"perGpuHour","stats":{"n":116,"min":3.3996,"p25":4.4075,"median":4.775,"p75":5.1422,"max":8.1925},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:A100:marketplace","metric":"perGpuHour","stats":{"n":2,"min":0.8461,"p25":0.86865,"median":0.8912,"p75":0.91375,"max":0.9363},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:A100:marketplace","metric":"perGpuHour","stats":{"n":2,"min":0.8022,"p25":0.8427,"median":0.8832,"p75":0.9237,"max":0.9642},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:B200:cloud-list","metric":"perGpuHour","stats":{"n":19,"min":27.04,"p25":31.3675,"median":33.8,"p75":37.18,"max":54.08},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:B200:marketplace","metric":"perGpuHour","stats":{"n":1,"min":7.4878,"p25":7.4878,"median":7.4878,"p75":7.4878,"max":7.4878},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:B200:marketplace","metric":"perGpuHour","stats":{"n":1,"min":7.376,"p25":7.376,"median":7.376,"p75":7.376,"max":7.376},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:B300:marketplace","metric":"perGpuHour","stats":{"n":1,"min":8.7552,"p25":8.7552,"median":8.7552,"p75":8.7552,"max":8.7552},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:H100:cloud-list","metric":"perGpuHour","stats":{"n":87,"min":6.98,"p25":8.5875,"median":9.14,"p75":14.747,"max":23.326},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:H100:marketplace","metric":"perGpuHour","stats":{"n":3,"min":2.524,"p25":2.5292,"median":2.5344,"p75":2.879425,"max":3.22445},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:H100:marketplace","metric":"perGpuHour","stats":{"n":3,"min":2.40055,"p25":2.467775,"median":2.535,"p75":2.879725,"max":3.22445},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:H200:cloud-list","metric":"perGpuHour","stats":{"n":32,"min":10.6,"p25":12.6405,"median":13.515,"p75":14.204,"max":21.2},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:H200:marketplace","metric":"perGpuHour","stats":{"n":2,"min":3.60595,"p25":3.693613,"median":3.781275,"p75":3.868938,"max":3.9566},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:H200:marketplace","metric":"perGpuHour","stats":{"n":2,"min":3.6605,"p25":3.78795,"median":3.9154,"p75":4.04285,"max":4.1703},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:L40S:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.7356,"p25":0.7356,"median":0.7356,"p75":0.7356,"max":0.7356},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:MI300X:cloud-list","metric":"perGpuHour","stats":{"n":17,"min":6,"p25":7.2,"median":7.5,"p75":8.4,"max":12},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX 4090:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.4352,"p25":0.4352,"median":0.4352,"p75":0.4352,"max":0.4352},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX 5090:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.6651,"p25":0.6651,"median":0.6651,"p75":0.6651,"max":0.6651},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX 4090:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.43325,"p25":0.43325,"median":0.43325,"p75":0.43325,"max":0.43325},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX 5090:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.6674,"p25":0.6674,"median":0.6674,"p75":0.6674,"max":0.6674},"origin":"live"}
 {"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX 6000 Ada:marketplace","metric":"perGpuHour","stats":{"n":1,"min":0.6689,"p25":0.6689,"median":0.6689,"p75":0.6689,"max":0.6689},"origin":"live"}
-{"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX PRO 6000:marketplace","metric":"perGpuHour","stats":{"n":2,"min":1.5116,"p25":1.530425,"median":1.54925,"p75":1.568075,"max":1.5869},"origin":"live"}
+{"date":"2027-01-02","dataset":"gpu","key":"gpu:RTX PRO 6000:marketplace","metric":"perGpuHour","stats":{"n":2,"min":1.49355,"p25":1.517113,"median":1.540675,"p75":1.564238,"max":1.5878},"origin":"live"}
 {"date":"2027-01-02","dataset":"token","key":"token:cloud-platform","metric":"input","stats":{"n":638,"min":0.035,"p25":0.18,"median":0.56,"p75":2,"max":16},"origin":"live"}
 {"date":"2027-01-02","dataset":"token","key":"token:cloud-platform","metric":"output","stats":{"n":638,"min":0.04,"p25":0.5,"median":2.4,"p75":10,"max":80},"origin":"live"}
 {"date":"2027-01-02","dataset":"token","key":"token:direct","metric":"input","stats":{"n":354,"min":0.0375,"p25":0.3,"median":1.25,"p75":2,"max":30},"origin":"live"}
