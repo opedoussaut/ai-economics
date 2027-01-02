@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T19:56:10.052Z",
+ "generatedAt": "2027-01-02T00:15:34.475Z",
  "sources": {
   "azure": {
    "fetchedAt": "2027-01-01T19:56:10.052Z",
@@ -9,7 +9,7 @@
    "recordCount": 271
   },
   "vast": {
-   "fetchedAt": "2027-01-01T17:46:35.388Z",
+   "fetchedAt": "2027-01-02T00:15:34.475Z",
    "upstreamVersion": null,
    "url": "https://console.vast.ai/api/v0/bundles/",
    "recordCount": 15
@@ -8983,21 +8983,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 54,
-    "min": 0.3748,
-    "p25": 0.7281,
-    "median": 0.86835,
-    "p75": 1.002625,
+    "n": 62,
+    "min": 0.3756,
+    "p25": 0.68015,
+    "median": 0.8461,
+    "p75": 1.00135,
     "max": 1.4864
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:A100 SXM4",
@@ -9025,19 +9025,19 @@
    "perGpuHourStats": {
     "n": 64,
     "min": 0.4015,
-    "p25": 0.66765,
-    "median": 0.9485,
-    "p75": 1.12165,
-    "max": 1.4006
+    "p25": 0.66775,
+    "median": 0.9363,
+    "p75": 1.1347,
+    "max": 1.4011
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:B200",
@@ -9063,21 +9063,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 36,
-    "min": 6.2377,
-    "p25": 7.3411,
-    "median": 7.48855,
-    "p75": 7.5015,
+    "n": 35,
+    "min": 5.0013,
+    "p25": 7.3753,
+    "median": 7.4878,
+    "p75": 7.5013,
     "max": 7.5104
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:B300",
@@ -9103,21 +9103,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 37,
+    "n": 35,
     "min": 8.488,
-    "p25": 8.7526,
-    "median": 8.7604,
-    "p75": 9.3854,
-    "max": 11.2509
+    "p25": 8.752,
+    "median": 8.7552,
+    "p75": 9.3773,
+    "max": 12.5005
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:H100 NVL",
@@ -9143,21 +9143,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 7,
+    "n": 6,
     "min": 2.7889,
-    "p25": 3.1164,
-    "median": 3.1363,
-    "p75": 3.2806,
-    "max": 3.4022
+    "p25": 3.12425,
+    "median": 3.22445,
+    "p75": 3.682325,
+    "max": 3.8289
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:H100 PCIE",
@@ -9183,21 +9183,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 6,
-    "min": 2.2497,
-    "p25": 2.533675,
-    "median": 2.53415,
-    "p75": 2.636925,
+    "n": 5,
+    "min": 2.5336,
+    "p25": 2.5339,
+    "median": 2.5344,
+    "p75": 2.6711,
     "max": 2.7104
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:H100 SXM",
@@ -9223,21 +9223,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 6,
-    "min": 2.0778,
-    "p25": 2.5379,
-    "median": 2.94685,
-    "p75": 3.2892,
-    "max": 3.4053
+    "n": 14,
+    "min": 1.7344,
+    "p25": 2.0736,
+    "median": 2.524,
+    "p75": 3.21295,
+    "max": 5.1304
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:H200",
@@ -9263,21 +9263,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 18,
-    "min": 3.7575,
-    "p25": 3.854875,
-    "median": 3.9167,
-    "p75": 4.7934,
-    "max": 5.2642
+    "n": 24,
+    "min": 3.7425,
+    "p25": 3.9383,
+    "median": 3.9566,
+    "p75": 4.248375,
+    "max": 4.9894
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:H200 NVL",
@@ -9303,21 +9303,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 55,
-    "min": 3.2026,
+    "n": 62,
+    "min": 3.2052,
     "p25": 3.4678,
-    "median": 3.667,
-    "p75": 4.00045,
-    "max": 4.9224
+    "median": 3.60595,
+    "p75": 4.000975,
+    "max": 4.3006
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:L40S",
@@ -9343,21 +9343,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 23,
-    "min": 0.6007,
-    "p25": 0.72165,
-    "median": 0.7344,
-    "p75": 0.7472,
-    "max": 0.8704
+    "n": 25,
+    "min": 0.6022,
+    "p25": 0.7339,
+    "median": 0.7356,
+    "p75": 0.8022,
+    "max": 0.8726
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:RTX 4090",
@@ -9384,20 +9384,20 @@
    "reserved3yPerHour": null,
    "perGpuHourStats": {
     "n": 64,
-    "min": 0.3296,
-    "p25": 0.430925,
-    "median": 0.4426,
-    "p75": 0.4824,
-    "max": 0.8044
+    "min": 0.2544,
+    "p25": 0.4257,
+    "median": 0.4352,
+    "p75": 0.521875,
+    "max": 0.8022
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:RTX 5090",
@@ -9425,19 +9425,19 @@
    "perGpuHourStats": {
     "n": 64,
     "min": 0.4015,
-    "p25": 0.589525,
-    "median": 0.66815,
-    "p75": 0.801975,
-    "max": 1.1037
+    "p25": 0.6025,
+    "median": 0.6651,
+    "p75": 0.8011,
+    "max": 1.1462
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:RTX 6000Ada",
@@ -9463,21 +9463,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 17,
+    "n": 18,
     "min": 0.5793,
-    "p25": 0.6689,
-    "median": 0.6864,
-    "p75": 0.8676,
-    "max": 1.0011
+    "p25": 0.626625,
+    "median": 0.6689,
+    "p75": 0.8306,
+    "max": 1.0022
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:RTX PRO 6000 S",
@@ -9503,21 +9503,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 46,
-    "min": 1.3496,
-    "p25": 1.4672,
-    "median": 1.5617,
+    "n": 50,
+    "min": 1.3456,
+    "p25": 1.467325,
+    "median": 1.5869,
     "p75": 1.694275,
-    "max": 2.0009
+    "max": 2.366
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   },
   {
    "id": "vast:RTX PRO 6000 WS",
@@ -9543,21 +9543,21 @@
    "reserved1yPerHour": null,
    "reserved3yPerHour": null,
    "perGpuHourStats": {
-    "n": 41,
-    "min": 1.2822,
-    "p25": 1.4022,
-    "median": 1.4689,
-    "p75": 1.6807,
-    "max": 13.9444
+    "n": 54,
+    "min": 1.3069,
+    "p25": 1.412325,
+    "median": 1.5116,
+    "p75": 1.70775,
+    "max": 2.2704
    },
    "sourceUrl": "https://cloud.vast.ai/create/",
    "collectedFrom": "https://console.vast.ai/api/v0/bundles/",
-   "observedAt": "2027-01-01T17:46:35.388Z",
-   "firstSeenAt": "2026-10-23T05:21:30.877Z",
+   "observedAt": "2027-01-02T00:15:34.475Z",
    "effectiveDate": null,
-   "listed": true,
+   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary.",
+   "firstSeenAt": "2026-10-23T05:21:30.877Z",
    "delistedAt": null,
-   "notes": "Statistics over verified, rentable on-demand offers at collection time. Per-GPU price = offer dph_total / GPUs in offer; includes host CPU/RAM share and default disk, excludes bandwidth. Host quality and reliability vary."
+   "listed": true
   }
  ]
 }
